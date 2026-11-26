@@ -1,0 +1,1 @@
+PWA manifest is in public/manifest.webmanifest
